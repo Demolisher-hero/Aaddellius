@@ -1,0 +1,51 @@
+### Build & Target ###
+# Maven's build output directory (contains the large JAR)
+/target/
+# Standard wrapper jar is generally small and useful for CI/CD
+!.mvn/wrapper/maven-wrapper.jar
+
+### Sensitive Configuration ###
+# CRITICAL: DO NOT COMMIT LIVE PASSWORDS OR API KEYS
+# The file below has your actual database password and AI key. It MUST be ignored.
+src/main/resources/application-local.properties
+
+# IMPORTANT: The line below was removed from your old gitignore,
+# because application.properties now contains safe placeholders you DO want to commit.
+# # src/main/resources/application.properties
+
+# If you are using a YAML file instead
+# src/main/resources/application.yml
+
+### IDE & Tooling Files ###
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Operating System Files
+.DS_Store
+Thumbs.db

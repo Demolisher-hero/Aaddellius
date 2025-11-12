@@ -1,0 +1,63 @@
+/* src/main/resources/static/css/style.css */
+
+body {
+    /* FIX: Using a reliable CDN URL instead of a local file path */
+    background-image: url('https://e0.pxfuel.com/wallpapers/134/761/desktop-wallpaper-black-background-metal-1920%C3%971440-13-507f977a064c7-8556-w-m-physical-theatre-black-and-grey.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    color: #eeeeee; /* Light text color for dark background */
+}
+
+/* Container transparency (allowing background to show) */
+.container {
+    background-color: rgba(0, 0, 0, 0.6) !important; /* Dark, 60% opaque */
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+    margin-top: 50px;
+    margin-bottom: 50px;
+    flex-grow: 1;
+}
+
+/* Card transparency */
+.card {
+    background-color: rgba(255, 255, 255, 0.1) !important; /* Light, 90% transparent */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Style for card headers */
+.card-header {
+    background-color: #330066 !important;
+    color: white;
+    font-weight: bold;
+}
+
+/* Style buttons */
+.btn-primary {
+    background-color: #6a11cb !important;
+    border-color: #6a11cb !important;
+}
+
+.btn-secondary {
+    background-color: #2575fc !important;
+    border-color: #2575fc !important;
+}
+
+.card-body {
+    text-align: left;
+    color: #eeeeee;
+}
+
+/* Ensure form control backgrounds are transparent for the dark theme */
+.form-control {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #eeeeee !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}

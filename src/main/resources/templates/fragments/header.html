@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" th:href="@{/}">Aaddellius :)</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/}">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/profile/create}">Create Profile</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/chatbot}">Chatbot</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/image-generator}">Image Generator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/video}">Video</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/license}">License</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/connection}">Connection</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" th:href="@{/product}">Product</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<th:block th:fragment="bootstrap_js">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+</th:block>
+
+</body>
+</html>
